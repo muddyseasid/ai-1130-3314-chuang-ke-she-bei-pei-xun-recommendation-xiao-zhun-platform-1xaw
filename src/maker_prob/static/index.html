@@ -1,0 +1,5 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>设备培训校准</title><link rel="stylesheet" href="/static/theme.css"><script src="/static/desk.js" defer></script></head>
+<body><main><header><div><p>创客工场 / 设备培训</p><h1>培训概率校准</h1></div><form><label for="scenario">放行方案</label><select id="scenario" name="scenario"><option value="regular">首轮审计</option><option value="exception">零容差复核</option></select><button type="submit">计算校准</button></form></header>
+<nav><a href="#curve">分桶图</a><a href="#capacity">席位表</a><a href="#counts">完课分布</a></nav>
+<dl id="metrics" class="kpis"></dl><div class="layout"><section id="curve" class="panel curve"><h2>预测 / 实际</h2><p id="state" role="status">读取培训数据</p><div id="buckets"></div></section>
+<section id="capacity" class="panel"><h2>可发放席位</h2><ul id="seats"></ul></section><section class="panel" id="counts"><h2>分桶支持度</h2><ul id="bucket-counts"></ul></section><section class="panel"><h2>审核阻断</h2><ul id="problems"></ul></section></div><footer id="receipt"></footer></main></body></html>

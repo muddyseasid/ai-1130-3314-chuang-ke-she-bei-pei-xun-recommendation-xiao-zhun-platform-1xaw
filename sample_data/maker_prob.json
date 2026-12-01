@@ -1,0 +1,67 @@
+{
+  "displays": [
+    {
+      "exposure": "E1",
+      "device": "Laser",
+      "shown": 1,
+      "clicked": true
+    },
+    {
+      "exposure": "E2",
+      "device": "Laser",
+      "shown": 2,
+      "clicked": true
+    },
+    {
+      "exposure": "E3",
+      "device": "Lathe",
+      "shown": 3,
+      "clicked": true
+    },
+    {
+      "exposure": "E4",
+      "device": "Lathe",
+      "shown": 4,
+      "clicked": false
+    },
+    {
+      "exposure": "E5",
+      "device": "Laser",
+      "shown": 19,
+      "clicked": true
+    }
+  ],
+  "training": [
+    {
+      "exposure": "E1",
+      "done": 3
+    },
+    {
+      "exposure": "E2",
+      "done": 7
+    },
+    {
+      "exposure": "E3",
+      "done": 21
+    }
+  ],
+  "audited_at": 20,
+  "conversion_window": 7,
+  "bin_edges": [
+    0,
+    0.3,
+    0.6,
+    1
+  ],
+  "capacity": {
+    "Laser": 1,
+    "Lathe": 2
+  },
+  "min_clicks": 1,
+  "max_ece": 0.5,
+  "priority_devices": [
+    "Laser",
+    "Laser",
+    "Lathe"
+  ]
+}
